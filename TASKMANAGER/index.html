@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🔥 Task Manager + Progress Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔥 Task Manager</h1>
+      <p class="lead">Track your tasks, set priority, update progress — all saved locally!</p>
+    </header>
+
+    <section class="card" id="task-form">
+      <input id="title" placeholder="Task title">
+      <input id="due" type="date">
+      <select id="priority">
+        <option value="low">Low Priority</option>
+        <option value="medium">Medium Priority</option>
+        <option value="high">High Priority</option>
+      </select>
+      <textarea id="desc" placeholder="Short description (optional)"></textarea>
+      <div class="actions">
+        <button id="addBtn">Add Task</button>
+        <button id="updateBtn" style="display:none">Save Edit</button>
+        <button id="cancelEdit" style="display:none">Cancel</button>
+      </div>
+    </section>
+
+    <section id="list" class="tasks"></section>
+
+    <div class="card" id="stats">
+      <div>Total Tasks: <span id="total">0</span></div>
+      <div>Completed: <span id="completed">0</span></div>
+      <div class="progress">
+        <i id="overallBar" style="width:0%"></i>
+      </div>
+      <div>Overall Progress: <span id="overallPct">0%</span></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
